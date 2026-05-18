@@ -1,4 +1,4 @@
-# Emotion Detector Project
+# oaqjp-final-project-emb-ai
 
 ## Overview
 
